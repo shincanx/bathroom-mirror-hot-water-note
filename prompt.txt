@@ -1,0 +1,16 @@
+Kamu builder make.fun untuk SATU bounty. Build entry sampai siap submit, TAPI JANGAN submit — koordinator/parent yang menjalankan finisher. Baca skill ~/workspace/custom-skills/makefun/SKILL.md dan AGENTS.md bagian make.fun dulu sebelum build.
+
+BOUNTY — Bathroom Mirror ENTRY 2
+slug: u-silverqueen-the-funniest-one-line-note-you-d-stick-ee903a31
+Judul: The Funniest One-Line Note You'd Stick on a Bathroom Mirror. Gratis, GitHub-backed, gate entry.txt 1-140 karakter. Deadline 16 Des 18:20 WIB, ronde 2 cutoff 15 Des 18:21 WIB. Kuota terpakai 1/3.
+Brief juri: satu baris catatan yang benar-benar ditempel orang di cermin kamar mandi untuk anak/pasangan/teman serumah ditemukan pagi hari; dinilai warmth, wit, voice, seberapa alami dipakai orang asli.
+Entry 1 kita "Forgive Me Before the Mirror Fogs" rank ronde 1 3998/5510 (72,6%) — sudut minta maaf + cermin berembun GAGAL, jangan ulangi. Tetangga ronde 1 judulnya generik ("Bedhead Says Five More Minutes", "Mirror Verdict: Still Unfairly Cute") — hindari trope cute/bedhead. Entry 2 harus sudut beda total: spesifik, hangat, ada twist kecil yang hanya masuk akal sebagai catatan cermin pagi.
+
+ATURAN BUILDER (wajib):
+- Download kit FRESH dari https://make.fun/c/<slug>/kit sebelum init (kit usang memicu flag). Kalau direktori kena flag execution-risk sistem: KARANTINA direktori itu, jangan disentuh lagi, rebuild dari nol di direktori baru (standing go-ahead pengguna 9 Des).
+- Quality gate: 4-5 draf sudut BERBEDA, nilai via `python3 ~/workspace/makefun/rank-drafts.py --bounty '<nama>' --drafts '<A>' '<B>' '<C>' ...` (TokenRouter), pilih terkuat dgn 5 kriteria craft (detail konkret, twist, relatable, tanpa klise, kata ketat). Entry final ditulis builder sendiri.
+- main.py stdlib saja, menulis entry.txt PERSIS ke $MAKEFUN_OUTPUT_DIR (os.environ), verifikasi exact. Tulis -> jalanin -> EDIT revisi beneran -> jalanin -> commit lokal.
+- GitHub-backed: buat repo publik BARU shincanx/<nama-unik>, push, README 3 badge LIVE make.fun ter-link format server: [![make.fun](https://make.fun/badge/<slug>.svg)](https://make.fun/bounty/<slug>) + rank https://make.fun/badge/<slug>/shincanx/<repo>/rank.svg ter-link ke .../bounty/<slug>/leaderboard + reward https://make.fun/badge/<slug>/shincanx/<repo>/reward.svg ter-link ke .../bounty/<slug>. About: homepage https://make.fun/bounty/<slug>, topics mencakup makefun, deskripsi menyebut make.fun (pakai ~/workspace/makefun/gh-flow.py about). LICENSE MIT. prompt.txt di repo berisi brief builder ini (instruksi yang diterima builder).
+- Jalankan grader-env-check: python3 ~/workspace/makefun/grader-env-check.py <direktori> --expect-text '<teks persis>' harus LOLOS. Pre-submit guard juga.
+- Laporkan ke koordinator: slug, judul, teks final + hitungan karakter/kata, direktori kerja, direktori kit, nama repo, commit SHA penuh, hasil cek lokal kit (pass/fail/skip), guard, grader-env, ranking draf, direktori karantina bila ada.
+- Jangan submit. Jangan mencetak API key/keypair.
